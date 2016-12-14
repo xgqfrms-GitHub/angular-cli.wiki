@@ -50,8 +50,9 @@ $ browser-sync start --server --files "./dist/*.html & ./dist/*.js"
 
 ## /app/dist/ path
 
+```sh
 $ cd dist
-$ browser-sync start --server --files "./*.html"
 
+$ browser-sync start --server --files "./*.html"
 ``` 
 
